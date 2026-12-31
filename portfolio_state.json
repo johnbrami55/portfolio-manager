@@ -61,10 +61,10 @@
       "trailing_high": 121.48,
       "beta": 3.02,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 56.57,
-      "current_price_eur": 53.3625,
-      "position_eur": 53.36
+      "eur_usd": 1.0589,
+      "current_price": 57.5,
+      "current_price_eur": 54.303,
+      "position_eur": 54.3
     },
     "PC6.F": {
       "entry_price": 1.0795,
@@ -75,10 +75,10 @@
       "trailing_high": 1.0795,
       "beta": 1.0,
       "currency": "EUR",
-      "eur_usd": 1.0601,
-      "current_price": 1.1885,
-      "current_price_eur": 1.1885,
-      "position_eur": 118.85
+      "eur_usd": 1.0589,
+      "current_price": 1.165,
+      "current_price_eur": 1.165,
+      "position_eur": 116.5
     },
     "ASTS": {
       "entry_price": 84.7,
@@ -89,10 +89,10 @@
       "trailing_high": 84.7,
       "beta": 3.21,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 25.19,
-      "current_price_eur": 23.7617,
-      "position_eur": 95.05
+      "eur_usd": 1.0589,
+      "current_price": 26.47,
+      "current_price_eur": 24.9983,
+      "position_eur": 99.99
     },
     "CIFR": {
       "entry_price": 22.38,
@@ -103,10 +103,10 @@
       "trailing_high": 22.38,
       "beta": 3.16,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 6.41,
-      "current_price_eur": 6.0466,
-      "position_eur": 60.47
+      "eur_usd": 1.0589,
+      "current_price": 6.85,
+      "current_price_eur": 6.4691,
+      "position_eur": 64.69
     },
     "CORZ": {
       "entry_price": 19.31,
@@ -117,10 +117,10 @@
       "trailing_high": 19.31,
       "beta": 2.82,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 10.835,
-      "current_price_eur": 10.2207,
-      "position_eur": 81.77
+      "eur_usd": 1.0589,
+      "current_price": 11.38,
+      "current_price_eur": 10.7473,
+      "position_eur": 85.98
     },
     "HIMS": {
       "entry_price": 33.305,
@@ -131,10 +131,10 @@
       "trailing_high": 33.305,
       "beta": 1.88,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 12.29,
-      "current_price_eur": 11.5932,
-      "position_eur": 69.56
+      "eur_usd": 1.0589,
+      "current_price": 12.6,
+      "current_price_eur": 11.8994,
+      "position_eur": 71.4
     },
     "IONQ": {
       "entry_price": 50.665,
@@ -145,10 +145,10 @@
       "trailing_high": 50.665,
       "beta": 2.84,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 33.92,
-      "current_price_eur": 31.9967,
-      "position_eur": 191.98
+      "eur_usd": 1.0589,
+      "current_price": 32.05,
+      "current_price_eur": 30.268,
+      "position_eur": 181.61
     },
     "RKLB": {
       "entry_price": 99.36,
@@ -159,10 +159,10 @@
       "trailing_high": 99.36,
       "beta": 2.65,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 53.46,
-      "current_price_eur": 50.4288,
-      "position_eur": 50.43
+      "eur_usd": 1.0589,
+      "current_price": 53.67,
+      "current_price_eur": 50.6859,
+      "position_eur": 50.69
     },
     "WULF": {
       "entry_price": 16.8,
@@ -173,10 +173,10 @@
       "trailing_high": 16.8,
       "beta": 3.33,
       "currency": "USD",
-      "eur_usd": 1.0601,
-      "current_price": 9.79,
-      "current_price_eur": 9.2349,
-      "position_eur": 83.11
+      "eur_usd": 1.0589,
+      "current_price": 10.61,
+      "current_price_eur": 10.0201,
+      "position_eur": 90.18
     },
     "AIXA.DE": {
       "entry_price": 36.77,
@@ -189,12 +189,12 @@
       "take_profit": 43.388600000000004,
       "trailing_high": 36.77,
       "beta": 1.0,
-      "position_eur": 154.35,
+      "position_eur": 152.35,
       "currency": "EUR",
-      "eur_usd": 1.0601,
+      "eur_usd": 1.0589,
       "entry_score": 57.0,
-      "current_price": 30.87,
-      "current_price_eur": 30.87
+      "current_price": 30.47,
+      "current_price_eur": 30.47
     }
   },
   "last_rebal": "2026-11-17",
@@ -202,7 +202,7 @@
   "initial_capital": 1893.0,
   "cash_eur": 10.245817538292329,
   "current_regime": "BULL",
-  "last_run": "2026-12-30T21:37:04.093422",
+  "last_run": "2026-12-31T02:16:51.476190",
   "performance": {
     "total_pnl_eur": 31.80184459245939,
     "total_pnl_pct": 0.016799706599291805,
